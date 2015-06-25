@@ -22,3 +22,7 @@ boot2docker is for non-Linux OS
 * app = python manage.py
 
 **boot2docker ip** - returns ip address
+
+Every so often you'll want to run this cleanup command
+
+    docker rmi $(docker images --quiet --filter "dangling=true")
