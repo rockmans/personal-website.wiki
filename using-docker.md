@@ -40,7 +40,11 @@ to start up the dev server locally
 
 to run tests
 
-    docker-compose run tests
+    docker-compose up tests
+
+force shut down all open/running containers
+
+    docker-compose rm --force
 
 drops you into the bash shell to be able to run django commands (ie, migrate) inside of the docker container - app = python manage.py.  type exit to leave 
 
