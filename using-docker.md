@@ -38,6 +38,10 @@ to start up the dev server locally
 
     docker-compose run --service-ports dev
 
+to run tests
+
+    docker-compose run tests
+
 drops you into the bash shell to be able to run django commands (ie, migrate) inside of the docker container - app = python manage.py.  type exit to leave 
 
     docker-compose run dev bash
