@@ -20,7 +20,7 @@ are things weird? try again...
 
 wipe VM and start over
 
-    boot2docker reinit
+    boot2docker reset
 
 run in every shell with parenthesis, every time you want to use docker - sets environment variable needed to use Docker
 
