@@ -8,6 +8,9 @@ installs a wrapper for the docker command line interface.  Once you install this
 
     sudo pip install docker-compose
 
+
+To get social auth working 
+    echo "{ip address} local.rockman.life" >> /etc/hosts
 ---
 
 start docker vm
