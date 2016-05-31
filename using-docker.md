@@ -1,3 +1,5 @@
+BELOW IS OUT OF DATE, INSTEAD follow: https://docs.docker.com/machine/get-started/
+
 ## boot2docker is for non-Linux OS
 
 for initial setup
